@@ -1,0 +1,13 @@
+@"
+node_modules
+dist
+.env
+.env.*
+.DS_Store
+*.log
+"@ | Out-File -Encoding ascii .gitignore
+
+git rm -r --cached node_modules -q
+git add .gitignore
+git commit -m "Remove node_modules from repo"
+git push
