@@ -4,7 +4,7 @@ import { MailIcon, PhoneIcon, PinIcon, LinkedinIcon, GithubIcon } from "./Icons.
 
 const details = [
   { label: "Email", value: profile.email, href: `mailto:${profile.email}`, Icon: MailIcon },
-  { label: "Phone", value: profile.phone, href: profile.phoneHref, Icon: PhoneIcon },
+
   { label: "Location", value: profile.location, Icon: PinIcon },
   { label: "LinkedIn", value: "linkedin.com/in/indira-indira05", href: profile.linkedin, Icon: LinkedinIcon, external: true },
   { label: "GitHub", value: "github.com/indira-raji", href: profile.github, Icon: GithubIcon, external: true },
