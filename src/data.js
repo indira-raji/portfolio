@@ -10,8 +10,7 @@ export const profile = {
   heroText:
     "I build modern and responsive web applications using React.js, Node.js and modern web technologies.",
   email: "indira2005r@gmail.com",
-  phone: "+91 84387 23532",
-  phoneHref: "tel:+918438723532",
+ 
   location: "Kayathar, Tamil Nadu, India",
   linkedin: "https://linkedin.com/in/indira-indira05",
   github: "https://github.com/indira-raji",
